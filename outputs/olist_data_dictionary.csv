@@ -1,0 +1,4 @@
+column_name,data_type,description,source,transformation_or_derivation,notes_or_concerns
+order_id,str,Unique order identifier.,orders,Copied from the source.,Primary key. One row per order.
+delivered_late,int64,Whether a delivered order arrived after its estimate.,orders,Compare actual and estimated delivery for delivered orders with both dates.,"1 = late, 0 = on time, missing = unknown."
+review_score_mean,float64,Average review score for the order.,order_reviews,Average available scores by order_id.,Main outcome on the 1–5 scale.
